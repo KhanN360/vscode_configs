@@ -1,0 +1,109 @@
+ONLY COPY THE CONTENTS OF THE FILE
+
+{
+    "security.workspace.trust.enabled": false,
+    "python.terminal.launchArgs": [],
+    "java.completion.guessMethodArguments": "off",
+    "editor.inlayHints.enabled": "off",
+    "files.associations": {
+        "*.py": "python"
+    },
+
+    "vim.leader": "<Space>",
+    "vim.useSystemClipboard": true,
+    "vim.insertModeKeyBindings": [
+        {
+            "before": ["k", "j"],
+            "after": ["<Esc>"]
+        }
+    ],
+    "vim.normalModeKeyBindings": [
+        {
+            "before": ["<S-j>"],
+            "after": ["5", "j"]
+        },
+        {
+            "before": ["<S-k>"],
+            "after": ["5", "k"]
+        },
+        {
+            "before": ["n"],
+            "after": ["n", "z", "z", "z", "v"]
+        },
+        {
+            "before": ["N"],
+            "after": ["N", "z", "z", "z", "v"]
+        },
+        {
+            "before": ["<leader>", "v"],
+            "commands": ["workbench.action.splitEditorRight"]
+        },
+        {
+            "before": ["<leader>", "h"],
+            "commands": ["workbench.action.splitEditorDown"]
+        },
+        {
+            "before": ["<leader>", "s", "e"],
+            "commands": ["workbench.action.evenEditorWidths"]
+        },
+        {
+            "before": ["<leader>", "x", "s"],
+            "commands": ["workbench.action.closeActiveEditor"]
+        },
+        {
+            "before": ["<Up>"],
+            "commands": ["workbench.action.decreaseViewHeight"]
+        },
+        {
+            "before": ["<Down>"],
+            "commands": ["workbench.action.increaseViewHeight"]
+        },
+        {
+            "before": ["<Left>"],
+            "commands": ["workbench.action.decreaseViewWidth"]
+        },
+        {
+            "before": ["<Right>"],
+            "commands": ["workbench.action.increaseViewWidth"]
+        }
+    ],
+
+    "extensions.experimental.affinity": {
+        "vscodevim.vim": 1
+    },
+
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 100,
+    "editor.minimap.enabled": false,
+    "editor.insertSpaces": true,
+    "terminal.integrated.scrollback": 10000,
+    "code-runner.runInTerminal": true,
+    "code-runner.ignoreSelection": true,
+    "remote.SSH.remotePlatform": {
+        "tinkercliffs1.arc.vt.edu": "linux",
+        "tinkercliffs2.arc.vt.edu": "linux",
+        "cui1.arc.vt.edu": "linux"
+    },
+    "editor.mouseWheelZoom": true,
+    "editor.tabSize": 4,
+    "editor.wordWrap": "off",
+    "python.defaultInterpreterPath": "python",
+    "editor.rulers": [80, 120],
+    "typescript.suggest.paths": false,
+    "javascript.suggest.paths": false,
+    "python.terminal.executeInFileDir": true,
+    "autoDocstring.docstringFormat": "numpy",
+    "terminal.integrated.suggest.inlineSuggestion": "off",
+    "terminal.integrated.suggest.cdPath": "off",
+    "terminal.integrated.suggest.enabled": false,
+    "workbench.iconTheme": "vscode-icons",
+    "vsicons.dontShowNewVersionMessage": true,
+
+    // **Settings Sync exclusions**
+    "settingsSync.ignoredSettings": [
+        "fortran.fortls.path",
+        "python.defaultInterpreterPath"
+    ],
+    "fortran.fortls.path": "/Users/nkhanh/miniconda3/envs/science/bin/fortls",
+    "workbench.colorTheme": "Visual Studio Dark - C++"
+}
